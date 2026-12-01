@@ -6,13 +6,6 @@ ODIN is a constituent architecture within the broader **NeuroCore** independent 
 
 > **Scope & Epistemic Notice:** RC1 is a reduced embedded proof-of-feasibility operating in **advisory-only** mode under synthetic validation protocols. It does not run on the proposed NeuroCore neuromorphic substrate, and no claim of biological equivalence, general cognition, or superiority over existing neuromorphic or embedded ML systems is made.
 
----
-
-## Architectural Overview
-
-![NeuroCore & ODIN Architectural Overview](B65F67E4-F985-470E-91D7-BEB47E2669C6.png)
-*Figure 1. Conceptual organization of the NeuroCore research programme, functional separation between ODIN, MNEMOS, and prospective architectures, and preliminary STM32G070 embedded evidence.*
-
 ### Synchronous Pipeline (`odin::native::Engine::tick()`)
 ODIN RC1 integrates nine functional domains plus runtime integrity supervision within a deterministic, statically allocated pipeline:
 
